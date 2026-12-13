@@ -1,0 +1,11 @@
+ism = input("ism kirit")
+familiya = input("familiya kirit")
+tel_num = int(input("telefon raqam kirit"))
+kasb= input("kasb kirit")
+
+print("=" * 30)
+print("VIZITKA")
+print("ism familiya:", ism.upper(), familiya.upper())
+print("kasb", kasb)
+print("telefon", tel_num)
+print("=" *30)
