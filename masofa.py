@@ -3,7 +3,7 @@ y = int(input("y ni kirit"))
 
 nuqta = (x,y)
 
-masofa = (x*2 + y*2)**0.5
+masofa = (x**2 + y*2)**0.5
 
 print("nuqta", nuqta)
 print("masofa", masofa)
